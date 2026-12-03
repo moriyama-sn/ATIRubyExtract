@@ -1,5 +1,5 @@
 # ATIRubyExtract
-Python tool that parses proprietary ATI Sushi 2.0 .so2 3D mesh files and extracts them into .obj files.
+Python tool that parses proprietary ATI Sushi 2.0 .so2 3D tech demo mesh files and extracts them into .obj files.
 Tested on DoubleCross tech demo.
 ### Usage:
 In the tech demo you wish to extract files for, rename "Sushi.ati" to "Sushi.zip" and extract it.
